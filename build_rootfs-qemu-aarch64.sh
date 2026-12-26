@@ -63,7 +63,7 @@ case "$DESKTOP_AUTOSTART" in true|false) ;; *) echo "错误：-L 只支持 true 
 case "$ENABLE_systemd257" in
   true)
     case "$DESKTOP" in
-      kde)
+      kde|hyprland)
         echo "提示：systemd 257 已启用，普通 KDE 位于验证支持白名单中。"
         ;;
       none)
