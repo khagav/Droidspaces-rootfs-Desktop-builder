@@ -257,7 +257,7 @@ jobs:
 
             if [ "$ENABLE_SYSTEMD257_INPUT" = "true" ]; then
               case "$DESKTOP" in
-                kde)
+                kde|hyprland)
                   message "已启用 systemd 257：普通 KDE 位于验证支持白名单中。" \
                     "systemd 257 is enabled: standard KDE is on the verified support allowlist."
                   ;;
